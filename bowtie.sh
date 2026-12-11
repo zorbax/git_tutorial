@@ -1,1 +1,10 @@
-bowtie2 input > output 
+bowtie2 input > output.txt
+
+
+
+
+
+
+
+
+
